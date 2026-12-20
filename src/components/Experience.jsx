@@ -1467,6 +1467,42 @@ export default function Experience({ v }) {
                                 Reviewed the AI designs and how to implement them correctly before development.
                               </p>
                             </div>
+                            <div
+                                style={{
+                                  border: '1px solid #1E2230',
+                                  borderRadius: '14px',
+                                  background: '#0B0D13',
+                                  padding: '18px',
+                                  display: 'flex',
+                                  flexDirection: 'column',
+                                  gap: '8px',
+                                }}
+                              >
+                              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                                    <svg
+                                      width="16"
+                                      height="16"
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="#C6F432"
+                                      strokeWidth="2"
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
+                                      aria-hidden="true"
+                                    >
+                                      <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8" />
+                                      <path d="M4 3v5h5" />
+                                      <path d="M4 13a8 8 0 0 0 14.5 4.5L20 16" />
+                                      <path d="M20 21v-5h-5" />
+                                    </svg>
+                                    <span style={{ fontWeight: '600', fontSize: '15px' }}>AI regression test cases</span>
+                                  </div>
+                                  <p style={{ margin: '0', fontSize: '14px', lineHeight: '1.65', color: '#B5BAC8' }}>
+                                    Built a repeatable test set for the AI assistant covering unsupported claims (hallucinations), failed
+                                    retrieval and unauthorized tool calls, each with an expected outcome, so every prompt or model change
+                                    can be re-checked for regressions.
+                                  </p>
+                              </div>
                           </div>
                         </div>
                       </>
