@@ -7,7 +7,7 @@ export const config = {
   name: "Minhaj ur Rehman",
   email: "minhajurrehman42069@gmail.com",
   linkedin: "https://www.linkedin.com/in/minhaj-ur-rehman-21502417a/",
-  github: "https://github.com/", // TODO: put your GitHub profile link here, e.g. https://github.com/your-username
+  github: "https://github.com/MinhajurRehman", // TODO: put your GitHub profile link here, e.g. https://github.com/your-username
   cv: `${base}Minhaj_Ur_Rehman_CV.pdf`, // file in /public
   avatar: `${base}avatar.png`, // file in /public
 };
